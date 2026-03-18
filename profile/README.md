@@ -2,6 +2,10 @@
   <img src="../assets/logo.png" alt="InfraMarkets" width="280" />
 </p>
 
+<p align="center">
+  <img src="../assets/banner.png" alt="Energy Markets. Open to Everyone." width="100%" />
+</p>
+
 **Institutional-grade prediction market infrastructure for energy and commodities, built on Solana.**
 
 ## About
@@ -11,10 +15,6 @@ InfraMarkets is building the decentralized exchange layer for energy and commodi
 Energy markets have long been opaque, fragmented, and restricted to a narrow set of institutional participants. InfraMarkets changes this by combining blockchain settlement with real-time data feeds, delivering a platform where price discovery is open, counterparty risk is eliminated, and access requires no credit checks or brokerage accounts.
 
 Our infrastructure is designed for reliability and precision at institutional scale — deterministic smart contract settlement, a high-throughput matching engine, and an oracle system that aggregates data from authoritative energy and commodity sources in real time.
-
-<p align="center">
-  <img src="../assets/banner.png" alt="Energy Markets. Open to Everyone." width="100%" />
-</p>
 
 ## Key Capabilities
 
