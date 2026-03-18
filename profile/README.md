@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="../assets/logo.png" alt="InfraMarkets" width="280" />
+</p>
+
+<p align="center">
+  <img src="../assets/banner.png" alt="Energy Markets. Open to Everyone." width="100%" />
+</p>
+
 # InfraMarkets
 
 **Institutional-grade prediction market infrastructure for energy and commodities, built on Solana.**
@@ -19,9 +27,19 @@ Our infrastructure is designed for reliability and precision at institutional sc
 - **API-first architecture** — Full programmatic access for automated trading strategies and liquidity provision
 - **Recurring market series** — Automatic rollover of time-windowed contracts for continuous market coverage
 
+## Platform
+
+<p align="center">
+  <img src="../assets/markets-map.png" alt="Global markets map" width="100%" />
+</p>
+
+<p align="center">
+  <img src="../assets/trading-interface.png" alt="Trading interface" width="100%" />
+</p>
+
 ## Data Coverage
 
-Our oracle infrastructure ingests and normalizes data from leading energy and commodity sources, including:
+Our oracle infrastructure aggregates more than **50 data sources** and **300+ data feeds**, ingesting and normalizing data from leading energy and commodity providers, including:
 
 - **ERCOT** — Texas electricity hub pricing
 - **CAISO** — California ISO electricity markets
@@ -41,7 +59,7 @@ InfraMarkets is built on a modern, vertically integrated stack:
 | Backend | TypeScript, Node.js, PostgreSQL, Redis |
 | Frontend | Next.js, React, TypeScript |
 | Oracle System | Python, FastAPI |
-| Real-time Data | WebSocket, Server-Sent Events |
+| Streaming & Events | Apache Kafka, WebSocket, Server-Sent Events |
 
 ## Get in Touch
 
