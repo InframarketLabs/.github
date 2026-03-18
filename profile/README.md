@@ -1,7 +1,6 @@
 <p align="center">
   <img src="../assets/logo.png" alt="InfraMarkets" width="280" />
 </p>
-
 <p align="center">
   <img src="../assets/banner.png" alt="Energy Markets. Open to Everyone." width="100%" />
 </p>
