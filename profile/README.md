@@ -1,6 +1,7 @@
 <p align="center">
   <img src="../assets/logo.png" alt="InfraMarkets" width="280" />
 </p>
+
 **Institutional-grade prediction market infrastructure for energy and commodities, built on Solana.**
 
 ## About
